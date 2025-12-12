@@ -1,0 +1,48 @@
+# general
+site: "MSP"
+rootroot: "/home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/"
+local: false
+#nodes_list: "/home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/default_nodes_list.txt"
+use_csm: false
+
+# software paths
+isisdir : "/home/sberton2/nobackup/.conda/envs/isis72/"
+isisdata : "/home/sberton2/nobackup/isis-data/"
+aspdir : "/explore/nobackup/people/sberton2/.local/opt/StereoPipeline-3.5.0-2025-04-28-x86_64-Linux/"
+
+# dem and crs
+crs_lonlat: "+proj=lonlat +units=m +a=2439.4e3 +b=2439.4e3 +no_defs"
+crs_stereo: "+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=0 +y_0=0 +units=km +a=2439.4e3 +b=2439.4e3 +no_defs"
+crs_stereo_meters: "+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=0 +y_0=0 +units=m +a=2439.4e3 +b=2439.4e3 +no_defs"
+#prioridem_full : "/home/sberton2/nobackup/RING/dems/HDEM_75S250M_ref2439p4km.tif" # /home/sberton2/nobackup/share/mercury_sp_dem/sfs_75_90_2440_250mpp.tif"
+prioridem_full: "/home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/ldem_0_5000mpp_avg_200mpp.tif"
+#prioridem_full: "/home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/ldem_0_200mpp.tif"
+
+# input images
+nimg_to_select: 20
+min_resolution: 400
+imglist_full: "root/mdis_nac_MSP_{{ tileid }}.in"
+datadir: '/home/sberton2/nobackup/RING/mercury_sp/data/'
+latrange: [-90, -75]
+source_url: 'http://pds-imaging.jpl.nasa.gov/data/messenger/'
+
+# selection options
+#size_of_cells: 500.0
+pixels_per_cell_per_side: 250
+targetmpp: 200
+pds_index_path: "/explore/nobackup/people/sberton2/RING/"
+pds_index_name: "CUMINDEX_MSGRMDS_1001"
+resolution_name: 'HORIZONTAL_PIXEL_SCALE'
+calibrate: 'mdisnac'
+#boxcentersfil : "Mercury/MSP/root/box_MSP.in"
+input_shp: "/home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/root/target_psr_sp.shp"
+max_slew : 20
+
+# sfs+ba options
+config_ba_path: "Mercury/MSP_config_ba.yaml"
+sfs_smoothness_weight: 2.5
+sfs_initial_dem_constraint_weight: 1e-5
+threshold_bad_image: 300 # meters
+min_count: 30
+shadow_threshold: 0.0005
+rendering_resolution: 200

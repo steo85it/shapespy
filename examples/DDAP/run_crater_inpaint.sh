@@ -1,0 +1,33 @@
+python crater_inpaint.py \
+    --dem /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs200/run-DEM-final.tif \
+    --shadow /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs/max_lit_200.tif \
+    --shadow-value 0.01 \
+    --buffer-px 5 \
+    --center-row 193 --center-col 226 \
+    --rim-radius-px 75 \
+    --depth-mode slope \
+    --dd-target 0.2 --dd-min 0.10 --dd-max 0.25 \
+    --out /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs_dem_crater_filled.tif \
+    --prior-out /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/crater_prior_model.tif \
+    --blend-width-frac 0.3 \
+    --interior-margin 0.05 \
+    --min-shadow-region-size 100 \
+    --blend-inner-frac 0.8 \
+    --blend-width-frac 0.2
+
+python crater_inpaint.py \
+    --dem /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs_dem_crater_filled.tif \
+    --shadow /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs/max_lit_200.tif \
+    --shadow-value 0.01 \
+    --buffer-px 5 \
+    --center-row 413 --center-col 418 \
+    --rim-radius-px 76 \
+    --depth-mode slope \
+    --dd-target 0.2 --dd-min 0.10 --dd-max 0.25 \
+    --out /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/sfs_dem_crater_filled2.tif \
+    --prior-out /home/sberton2/nobackup/RING/code/sfs_helper/examples/sfs/Mercury/MSP/proc/tile_0/cropped_10/crater_prior_model2.tif \
+    --blend-width-frac 0.3 \
+    --interior-margin 0.05 \
+    --min-shadow-region-size 100 \
+    --blend-inner-frac 0.8 \
+    --blend-width-frac 0.2

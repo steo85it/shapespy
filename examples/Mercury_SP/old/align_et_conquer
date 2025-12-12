@@ -1,0 +1,18 @@
+Guide to align DEM tiles after SfS
+----------------------------------
+
+Considering you have 25 tiles (0,4,20,24 are empty)
+
+Align all tiles with their neighbors using `align_dems.py`:
+set the tiles_dir, output_dir and number of points to use (tiles usually have overlap, ~20%);
+run `align_dems_slurm.sh` from its folder, update for loop to go through all cells
+=> you get 25 `output_dir/tile_X` directories with aligned tiles
+
+Merge the 3-4 aligned tiles in each dir together using `merge_blend.py` (very fast, also includes a point2dem conversion):
+looks for files with a given name (DEM- output of point2dem) in each `tile_X` dir and creates a `blended.tif` file
+
+Align all new 2x2 tiles with each other:
+update tiles_dir --> old output_dir and create new output_dir; evt increase max_points since tiles are larger;
+run `align_dems_slurm.py` only for tiles 0, 2, 10, 12, to get 4 3x3 mega-tiles
+
+Merge again to get 4 blended.tif to align to each other and merge.

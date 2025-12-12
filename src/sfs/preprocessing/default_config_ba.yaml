@@ -1,0 +1,24 @@
+entry_point: 0
+stop_point: 3
+parallel: true
+#max_pairwise_matches: 15500
+num_passes: 10
+use_csm: true
+#ip_per_tile: 2000
+#tri_weight: 0.05
+#tri_robust_threshold: 0.05
+#min_triangulation_angle: 0.1
+#heights_from_dem_uncertainty: 1000.
+#ip_detect_method: 0
+#parameter_tolerance: 1e-8
+min_matches: 500
+match_first_to_last: null
+num_iterations: 550
+#camera_position_weight: 0.0
+camera_weight: 0.0
+#rotation_weight: 0.0
+robust_threshold: 5
+#overlap_limit: 500
+camera_position_uncertainty_h: 100
+camera_position_uncertainty_v: 100
+remove_outliers_params: "75.0 3.0 100 100"
