@@ -39,8 +39,7 @@ setuptools.setup(
     },
     entry_points={
         'console_scripts': [
-            # If you have any scripts you want to be installed as executables
-            # 'script-name = mypackage.module:function',
+            'sfs-run = sfs.cli:main',
         ],
     },
 )
