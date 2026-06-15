@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: ShapeSpy paper release
+message: "If you use this software, please cite the associated journal paper and this archived release."
+type: software
+authors:
+  - family-names: Bertone
+    given-names: Stefano
+version: 0.2.0
+date-released: 2026-06-15
