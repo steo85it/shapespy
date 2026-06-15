@@ -1,13 +1,18 @@
 # SFS processing helper functions and ASP+ISIS wrappers
-[![DOI](https://zenodo.org/badge/319753409.svg)]()
+[![DOI](https://zenodo.org/badge/319753409.)](https://doi.org/10.5281/zenodo.19744935)
 
-Software suite for the analysis of 
+A collection of tools and helper functions for the analysis of planetary images and topography.
  
 ## Disclaimer
 
-This is scientific code in ongoing development: using it might be tricky, reading it can cause 
- headaches and results need to be thoroughly checked and taken with an healthy degree of mistrust!
+This is scientific code in (very) ongoing development: installing and using it will be tricky, reading it can cause 
+ headaches and results need to be thoroughly checked and taken with a healthy degree of mistrust!
 Use it at your own risk and responsibility. 
+As of this release, the code is mainly for internal use, and the release is meant for sharing insight on specific 
+procedures used for https://doi.org/10.3847/PSJ/ae5b70, rather than to provide a usable library 
+(i.e., you can try to use it, but you will likely fail and no dedicated support is guaranteed at this point). 
+Development is ongoing to provide a more usable and documented API for internal use and possibly for sharing.
+
  ## Installation ##
 
 ### Set up a virtual environment and clone the repository ###

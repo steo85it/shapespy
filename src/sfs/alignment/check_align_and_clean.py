@@ -125,7 +125,7 @@ def clean_subset_by_disparities(procdir, tileid, prefixes, matches_path, dispari
 if __name__ == '__main__':
 
     opt = SfsOpt.get_instance()
-    procdir = "/panfs/ccds02/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/CH3/proc/tile_0/"
+    procdir = None  # sanitized: set this path locally
     tileid = 0
     prefixes = [f'1mpp/'] #, 'ba/'] #, 'ia/']
     opt.set("local", False)

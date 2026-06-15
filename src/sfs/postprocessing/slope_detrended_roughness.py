@@ -163,10 +163,10 @@ local = False
 
 # Example usage with mock data
 if local:
-    pdir = "/home/sberton2/Lavoro/projects/A3CLR/"
+    pdir = None  # sanitized: set this path locally
     # set paths to computed/simulated and measured/real images
 else:
-    pdir = "/panfs/ccds02/nobackup/people/sberton2/RING/code/sfs_helper/examples/HLS/A3CLS/proc/tile_4/sel_0/products/"
+    pdir = None  # sanitized: set this path locally
 
 meas_path = f"{pdir}A304_GLDELEV_001.tif"
 comp_path = f"{pdir}A304_GLDELEV_001.tif"

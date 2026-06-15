@@ -337,7 +337,7 @@ def render_adjusted(mapproj_path, pdir, dem_path, indir='',
         try:
             out = render_match_image(indir, meshes={'stereo': f"{inner_mesh_path}_st{ext}",
                                                 'cart': f"{inner_mesh_path}{ext}"},
-                       path_to_furnsh="/explore/nobackup/projects/pgda/LRO/data/furnsh/furnsh.LRO.def.spkonly.LOLA",
+                       path_to_furnsh=None,
                        img_name=row[0], epo_utc=row[1], meas_path=row[2], basemesh=outer_mesh_path, point=point)
         except:
             logging.warning(f"- render_match_image failed for image {row[0]}. Continue.")

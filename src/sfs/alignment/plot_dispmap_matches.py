@@ -251,8 +251,7 @@ def plot_match_stats(csvfil, outpng, maxc, imglist=None):
 
 if __name__ == '__main__':
     sol = 'ba'
-    # procdir = "/home/sberton2/Lavoro/projects/Lunar_SP/DM2/proc_test/tile_4/"
-    procdir = "/explore/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/IM1/proc/tile_0/"
+    procdir = None  # sanitized: set this path locally
     img_list = None  # f"{procdir}../tile_5/final_selection_5.csv"
     csvfil = f"{procdir}stats/{sol}/{sol}*match*.csv"
     outpng = f"{procdir}stats/{sol}res_matches_.png"

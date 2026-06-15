@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-pdir = "/home/sberton2/Downloads/MSP/tile_0/ba_iter*/"
+pdir = None  # sanitized: set this path locally
 
 # Read the file and extract data
 match_offset_stats_path = glob(f"{pdir}run-mapproj_match_offset_stats.txt")

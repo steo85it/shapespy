@@ -18,7 +18,6 @@ def calibrate_mdis(imgnam, dirnam):
     call_script(dirnam=dirnam, script=f'{isisdir}bin/spiceinit',
                 args=[f"from={imgnam}.cub", "spksmithed=true", "cksmithed=true"], is_slurm=False)
 #                args=[f"from={imgnam}.cub", "spksmithed=false", "cksmithed=false"], is_slurm=False)                
-#                args=[f"from={imgnam}.cub", "spk=/home/emazaric/nobackup/MESSENGER/data/spk/msgr_20040803_20150430_od431sc_0.bsp", "cksmithed=true"], is_slurm=False)
     call_script(dirnam=dirnam, script=f'{isisdir}bin/mdiscal',
                 args=[f"from={imgnam}.cub", f"to={imgnam}.cal.cub"], is_slurm=False)
     os.remove(f"{dirnam}{imgnam}.cub")

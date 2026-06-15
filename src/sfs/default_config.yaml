@@ -70,6 +70,6 @@ rendering_resolution: 2
 
 # asp+isis paths
 # --------------
-isisdir: "/home/sberton2/nobackup/.conda/envs/isis72/"
-isisdata: "/home/sberton2/nobackup/isis-data/"
-aspdir: "/home/sberton2/nobackup/.local/opt/StereoPipeline-3.4.0-2024-06-19-x86_64-Linux/"
+isisdir: null
+isisdata: null
+aspdir: null

@@ -56,16 +56,15 @@ if __name__ == '__main__':
 
     # Example usage
     imgid = 'M129674288LE'
-    procdir = '/home/sberton2/Lavoro/code/geotools/examples/sfs/Moon/A3CLS/proc/tile_6/'
+    procdir = None  # sanitized: set this path locally
     camera_path = f"{procdir}{imgid}.cub"
     model_state_path = f'{procdir}run-{imgid}.model_state.json'
     output_path = f'{procdir}run-{imgid}.model_state_red.json'
     scale_factor = 10
 
-    aspdir = "/home/sberton2/.local/share/StereoPipeline-3.3.0-Linux/"
-    isisdir = ("/home/sberton2/.local/share/spack/opt/spack/linux-linuxmint21-skylake/gcc-11.4.0/"
-               "miniconda3-24.3.0-ynid3mehhgxzwhiqvdroz7r4mn26rwky/envs/isis")
-    isisdata = "/home/sberton2/Downloads/ISISDATA/"
+    aspdir = None  # sanitized: set this path locally
+    isisdir = None  # sanitized: set this path locally
+    isisdata = None  # sanitized: set this path locally
 
     set_asp(aspdir)
     set_isis(isisdir, isisdata)

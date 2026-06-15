@@ -33,7 +33,7 @@ def align_from_discrepancies(tileid, csvfil, map_nac_dir, diroffmap, parallel=Tr
 
     df = pd.concat(df_list)
     dfred = df.loc[:, ['img1', 'img2', 'median_x', 'median_y', 'nb_matches', 'nb_ba_matches']]
-    dfred.to_csv(f"/panfs/ccds02/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/IM1/proc/tile_0/align_lsqr.csv")
+    # sanitized: removed local absolute path
     exit()
 
     # remove rows with < 200 ba_matches (unreliable)
@@ -193,7 +193,7 @@ def align_with_ba(tileid, matches_path, bundle_adjust_prefix, excluded=[], paral
 
 if __name__ == '__main__':
 
-    pdir = "/panfs/ccds02/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/IM1/proc/tile_0/"
+    pdir = None  # sanitized: set this path locally
     csvfil = f"{pdir}stats/ba/ba_match_stats_.csv"
     map_nac_dir = f"{pdir}prj/ba/"
     diroffmap = f"{pdir}prj/off/"

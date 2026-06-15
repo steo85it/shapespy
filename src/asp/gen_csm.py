@@ -50,8 +50,7 @@ if __name__ == '__main__':
     prefix = sys.argv[1]
     dirnam = sys.argv[2]
 
-    set_asp("/home/sberton2/nobackup/.local/opt/StereoPipeline-3.3.0-Linux/")
-    # set_asp("/home/sberton2/.local/share/StereoPipeline-3.3.0-Linux/")
+    # sanitized: removed local absolute path
 
     gen_csm_line(prefix+'.cub')
     cam_test(dirnam, prefix, sample_rate=100)

@@ -22,16 +22,16 @@ crs_stereo = '+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=0 +y_0=0 +un
 crs_stereo_meters = '+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=0 +y_0=0 +units=m +a=1737.4e3 +b=1737.4e3 +no_defs'  # km, else for meters a*1000, b*1000
 
 if True:
-    pdir = "/explore/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/CH3/proc/tile_0/"
-    datadir = f'{os.environ["HOME"]}/nobackup/RING/data/LROC/'
+    pdir = None  # sanitized: set this path locally
+    datadir = None  # sanitized: set this path locally
     prioridem_path = f"{pdir}ldem_6.tif"
     # lowres_imgs = [x.split('/')[-1].split('.map.tif')[0] + 'E' for x in mapproj_path]
-    cumindex = pd.read_pickle(f"/explore/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/RDG/root/CUMINDEX_LROC.pkl")
+    cumindex = None  # sanitized: set this path locally
     img_sublist = None # f"{pdir}../tile_5/final_selection_5.csv"
     
-    aspdir = "/explore/nobackup/people/sberton2/.local/opt/StereoPipeline-3.2.1-alpha-2023-01-24-x86_64-Linux/"
-    isisdir = f"{os.environ['HOME']}/nobackup/.conda/envs/isis72/"
-    isisdata = f"{os.environ['HOME']}/nobackup/isis-data"
+    aspdir = None  # sanitized: set this path locally
+    isisdir = None  # sanitized: set this path locally
+    isisdata = None  # sanitized: set this path locally
 
 set_asp(aspdir)
 set_isis(isisdir, isisdata)

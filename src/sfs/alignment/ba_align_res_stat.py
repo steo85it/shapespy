@@ -61,7 +61,7 @@ def plot_img_alignments(statfil, outpng=None, threshold_bad_image=0.5):
 if __name__ == '__main__':
 
     pd.set_option('display.max_columns', None)
-    statfil = "/home/sberton2/Scaricati/stats_DM2b4_0_ba2.parquet"
+    statfil = None  # sanitized: set this path locally
 
     bad_images = plot_img_alignments(statfil)
     print(bad_images)

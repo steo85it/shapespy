@@ -92,7 +92,7 @@ def postpro(tileid, sel, final_selection, parallel=True, shadow_threshold=0.002,
         print("- Read ldem and compute vertical differences.")
 
         if opt.calibrate == 'lrocnac':
-            ldec = "/explore/nobackup/people/mkbarker/GCD/grid/20mpp/v4/newLDEMs_10032022/ldem_75s_final_adj_30mpp_ldec.tif"
+            ldec = None  # sanitized: set this path locally
         else:
             ldec = None
         ldem = f"{procdir}ldem_{tileid}_{opt.targetmpp}mpp.tif"
@@ -260,7 +260,7 @@ def postpro(tileid, sel, final_selection, parallel=True, shadow_threshold=0.002,
             return prj_img_path
 
         dem = f"{procdir}/ldem_{tileid}_fullA3.tif"
-        gdal_translate(procdir, filin=f"/explore/nobackup/people/sberton2/RING/dems/A3_sites/ldem5mpp_tile_{tileid}.tif",
+        gdal_translate(procdir, filin=None,
                        filout=dem,
                        tr=f"{opt.targetmpp} {opt.targetmpp}", r='cubicspline')
 

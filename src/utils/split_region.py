@@ -13,11 +13,10 @@ SfsOpt.display()
 SfsOpt.set('local', False)
 SfsOpt.set('site', "DM2_5m")
 if SfsOpt.get('local') == False:
-    SfsOpt.set('rootroot', f"{os.environ['HOME']}/nobackup/RING/code/sfs_helper/examples/HLS/{SfsOpt.get('site')}/")
-    SfsOpt.set('datadir', f'{os.environ["HOME"]}/nobackup/RING/data/LROC/')
+    SfsOpt.set("rootroot", "./examples/HLS/")  # sanitized default
+    SfsOpt.set("datadir", "./data/LROC/")  # sanitized default
 else:
     SfsOpt.set('rootroot', f"{os.environ['HOME']}/Lavoro/projects/HLS/{SfsOpt.get('site')}/")
-    # SfsOpt.set('datadir', f'{os.environ["HOME"]}/nobackup/RING/data/LROC/')
 
 SfsOpt.set('rootdir', f"{SfsOpt.get('rootroot')}root/")
 SfsOpt.set('procroot', f"{SfsOpt.get('rootroot')}proc/")
@@ -38,7 +37,7 @@ SfsOpt.set("crs_stereo", '+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=
                          '+b=1737.4e3 +no_defs')
 SfsOpt.set("crs_stereo_meters",
            'PROJCS["Moon (2015) - Sphere / Ocentric / South Polar", BASEGEOGCRS["Moon (2015) - Sphere / Ocentric", DATUM["Moon (2015) - Sphere", ELLIPSOID["Moon (2015) - Sphere",1737400,0, LENGTHUNIT["metre",1]]], PRIMEM["Reference Meridian",0, ANGLEUNIT["degree",0.0174532925199433]], ID["IAU",30100,2015]], CONVERSION["South Polar", METHOD["Polar Stereographic (variant A)", ID["EPSG",9810]], PARAMETER["Latitude of natural origin",-90, ANGLEUNIT["degree",0.0174532925199433], ID["EPSG",8801]], PARAMETER["Longitude of natural origin",0, ANGLEUNIT["degree",0.0174532925199433], ID["EPSG",8802]], PARAMETER["Scale factor at natural origin",1, SCALEUNIT["unity",1], ID["EPSG",8805]], PARAMETER["False easting",0, LENGTHUNIT["metre",1], ID["EPSG",8806]], PARAMETER["False northing",0, LENGTHUNIT["metre",1], ID["EPSG",8807]]], CS[Cartesian,2], AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]], AXIS["(N)",north, ORDER[2], LENGTHUNIT["metre",1]], ID["IAU",30135,2015]]')
-SfsOpt.set("prioridem_full", f"/explore/nobackup/people/mkbarker/GCD/grid/20mpp/v4/public/final/LDEM_83S_10MPP_ADJ.TIF")
+SfsOpt.set("prioridem_full", None)  # sanitized: set this path locally
 
 SfsOpt.set("size_of_cells", 2.)
 SfsOpt.set("pixels_per_cell_per_side", 20)
@@ -141,8 +140,7 @@ def split_region(box=None, shpin=None, gtiffin=None):
 
 if __name__ == '__main__':
 
-    split_region(gtiffin=f"/panfs/ccds02/nobackup/people/sberton2/RING/dems/DM2_final_adj_5mpp_surf.tif")
-    # split_region(shpin="/home/sberton2/Scaricati/test.shp")
+    split_region(gtiffin="path/to/input_dem.tif")
 
     # polygon = ((148950, 101400), (159895, 101400), (159895, 93800), (148950, 93800), (148950, 101400)) # DM2b4
     # polygon = ((x*1e-3, y*1e-3) for x,y in polygon)

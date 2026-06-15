@@ -312,7 +312,7 @@ def align_as_chain(pdir, imgs, indir, outdir, nmatches_rank=0, prev_adj=None, al
 
 if __name__ == '__main__':
 
-    pdir = "/explore/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/CH3/proc/tile_0/"
+    pdir = None  # sanitized: set this path locally
     indir = f"ba/"
     outdir = f"ia/"
     imgs = glob.glob(f"{pdir}prj/{indir}M*E_map.tif")

@@ -138,7 +138,7 @@ def is_within_longitude_range(lon, lon_bounds):
 
 if __name__ == '__main__':
 
-    rootdir = '/home/sberton2/tmp/SP75/'
+    rootdir = None  # sanitized: set this path locally
     filnam = 'CUMINDEX_MSGRMDS_1001' # 'INDEX_MESSDEM_1001' #
     import_data = False # True #
 

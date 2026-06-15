@@ -346,8 +346,7 @@ if __name__ == '__main__':
     site = sys.argv[1]
     tileid = sys.argv[2]
 
-    # procdir = f"/panfs/ccds02/nobackup/people/sberton2/RING/code/sfs_helper/examples/Lunar_SP/{site}/proc/"
-    procdir = f"/home/sberton2/Lavoro/projects/HLS/{site}/proc/"
+    procdir = None  # sanitized: set this path locally
 
     resid_df = []
     for exp, maxc in {'ba3': 0.5}.items():

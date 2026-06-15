@@ -280,10 +280,9 @@ if __name__ == '__main__':
 
     sel = 0
 
-    procdir = '/home/sberton2/nobackup/RING/code/sfs_helper/examples/HLS/A3CLS/proc/tile_3/'
-    # procdir = '/home/tmckenna/nobackup/sfs_helper/examples/HLS/A3BA/proc/tile_0/'
+    procdir = None  # sanitized: set this path locally
     # xyzi_full = f"{procdir}LDEM_80S_ADJ.parquet"
-    xyzi_full = "/explore/nobackup/people/mkbarker/GCD/grid/20mpp/v4/public/final/LDEM_80S_ADJ.XYZI"
+    xyzi_full = None  # sanitized: set this path locally
     # xyzi_full = f"{procdir}../../root/Site01_final_adj_5mpp_surf.tif"
     xyzi = f"{procdir}LDEM_80S_ADJ_XYZI_crop.parquet"
     # xyzi = f"{procdir}../../root/Site01_final_adj_XYZI_crop.parquet"
@@ -296,7 +295,6 @@ if __name__ == '__main__':
     # sfsmap = f"{procdir}sel_{sel}/products/A300_GLDELUP_001.tif" #checking that the corrections were applied from pc align the first time
     # sfsmap = f"{procdir}sfs1_sel{sel}_0.02_0.001/run-DEM-final.tif"
     sfsmap = f"{procdir}sel_0/products/A303_GLDELEV_001.tif"
-    # sfsmap = "/home/emazaric/CH3_SfS_MKB_preliminary.tif"
     # mask_shadows = f"{procdir}sel_0/products/A303_GLDOMOS_001.tif"
     # mask_shadows = f"{procdir}sel_{sel}/max_lit_aligned_0_sel{sel}.tif"
     mask_shadows = f"{procdir}sel_{sel}/products/A303_GLDOMOS_001.tif"
@@ -314,8 +312,7 @@ if __name__ == '__main__':
         crs_lonlat = "+proj=lonlat +units=m +a=1737.4e3 +b=1737.4e3 +no_defs"
         crs_stereo_meters = ('+proj=stere +lat_0=-90 +lon_0=0 +lat_ts=-90 +k=1 +x_0=0 +y_0=0 +units=m '
                              '+a=1737400 +b=1737400 +no_defs')
-        # aspdir = "/home/sberton2/.local/share/StereoPipeline-3.3.0-Linux/"
-        aspdir = "/home/sberton2/nobackup/.local/opt/StereoPipeline-3.3.0-Linux/"
+        aspdir = None  # sanitized: set this path locally
 
     check_alignment(procdir, xyzi_full, xyzi, mapshp, priormap, sfsmap,
                     mask_shadows, shadow_threshold, default_smoothing_resol)

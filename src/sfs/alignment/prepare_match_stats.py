@@ -145,8 +145,7 @@ if __name__ == '__main__':
     prefix = "ba/"
     tileid = 0
     
-    #procdir = "/home/sberton2/Lavoro/projects/Lunar_SP/DM2/proc_test/tile_4/"
-    procdir = f"/explore/nobackup/people/sberton2/RING/code/sfs_helper/examples/HLS/CH3/proc/tile_{tileid}/"
+    procdir = None  # sanitized: set this path locally
     outdir = f"{procdir}stats/{prefix}"
     img_sublist = None # f"{procdir}../tile_5/final_selection_5.csv"
 

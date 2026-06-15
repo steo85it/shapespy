@@ -155,7 +155,7 @@ def optim_imgsel2(df_,pixels):
     #print(df_['sol_lon'].unique())
     #print(df_)
     # exit()
-    df_.to_pickle("/home/sberton2/tmp/img21_df.pkl")
+    # sanitized: removed local absolute path
     # get unique images in cell
     img_in_cell = df_['img_id'].unique()
     # prepare arguments for maximize fct

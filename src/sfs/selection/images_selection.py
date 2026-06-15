@@ -83,7 +83,6 @@ def read_index(tileid):
     #print(df)
     # print(df.loc[df['tile'] == tileid].nacid.values)
     # retrieve cell shapefile
-    # tile = xr.open_dataset(f"/home/sberton2/Lavoro/projects/Lunar_SP/220615/proc_pgda/tile_{tileid}/sfs/run-DEM-final.tif")
 
     if SfsOpt.input_tif == None:
         input_shp_km_to_dem_crs = gpd.read_file(SfsOpt.input_shp)

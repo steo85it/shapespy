@@ -123,7 +123,7 @@ if __name__ == '__main__':
     fig = plt.figure()
     ax = fig.add_subplot(111, projection='3d')
 
-    root = "/home/sberton2/Lavoro/code/geotools/examples/SYLSFS/"
+    root = None  # sanitized: set this path locally
     auxdir = f"{root}aux/"
     outdir = f"{root}out/"
     prioridem = f"{auxdir}SLDEM15_cut.tif"
